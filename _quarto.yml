@@ -30,6 +30,8 @@ website:
         menu: 
           - text: "Multilevel Workshop"
             href: https://agrogan1.github.io/multilevel-workshop/
+          - text: "Multilevel Slides"
+            href: https://agrogan1.github.io/multilevel-slides/
           - text: "Global Families"
             href: https://agrogan1.github.io/globalfamilies/
           - text: "Mapping/GIS" 
