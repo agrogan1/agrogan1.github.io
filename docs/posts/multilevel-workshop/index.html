@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Andy Grogan-Kaylor">
-<meta name="dcterms.date" content="2025-07-09">
+<meta name="dcterms.date" content="2026-12-06">
 
 <title>Multilevel Workshop – Andrew Grogan-Kaylor</title>
 <style>
@@ -28,7 +28,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -84,20 +104,21 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="../../agrogan.css">
 <meta property="og:title" content="Multilevel Workshop – Andrew Grogan-Kaylor">
-<meta property="og:description" content="An In-Development Workshop on Multilevel Modeling">
+<meta property="og:description" content="A Workshop on Multilevel Modeling">
 <meta property="og:image" content="multilevel-workshop.png">
 <meta property="og:site_name" content="Andrew Grogan-Kaylor">
 <meta name="twitter:title" content="Multilevel Workshop – Andrew Grogan-Kaylor">
-<meta name="twitter:description" content="An In-Development Workshop on Multilevel Modeling">
+<meta name="twitter:description" content="A Workshop on Multilevel Modeling">
 <meta name="twitter:image" content="multilevel-workshop.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="Multilevel Workshop">
 <meta name="citation_author" content="Andy Grogan-Kaylor">
-<meta name="citation_publication_date" content="2025-07-09">
-<meta name="citation_cover_date" content="2025-07-09">
-<meta name="citation_year" content="2025">
-<meta name="citation_online_date" content="2025-07-09">
+<meta name="citation_publication_date" content="2026-12-06">
+<meta name="citation_cover_date" content="2026-12-06">
+<meta name="citation_year" content="2026">
+<meta name="citation_online_date" content="2026-12-06">
 <meta name="citation_language" content="en">
+<meta name="citation_reference" content="citation_title=Multilevel thinking: Discovering variation, universals, and particulars in cross-cultural research; citation_abstract=This book introduces the ideas of multilevel modeling. Chapters cover: the cross-sectional model; the longitudinal model; models for binary outcomes; and models for more complicated structures with multiple levels, or levels that are cross classified. Throughout the book, there is a focus on pedagogical effectiveness and intuitive presentation. Interwoven throughout the book also is the idea that multilevel models do not only allow one to control for statistical clustering or nesting but also allow one to explore the variation and diversity across a data set. This book provides a tutorial for applied researchers, especially those whose research has an advocacy component.; citation_author=Andrew Grogan-Kaylor; citation_publication_date=2025-07; citation_cover_date=2025-07; citation_year=2025; citation_fulltext_html_url=https://doi.org/10.1093/9780197806494.001.0001; citation_doi=10.1093/9780197806494.001.0001; citation_isbn=9780197806494;">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -222,12 +243,13 @@ ul.task-list li input[type="checkbox"] {
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
       <h1 class="title">Multilevel Workshop</h1>
-            <p class="subtitle lead">An In-Development Workshop on Multilevel Modeling</p>
+            <p class="subtitle lead">A Workshop on Multilevel Modeling</p>
                                 <div class="quarto-categories">
                 <div class="quarto-category">stats</div>
                 <div class="quarto-category">multilevel</div>
                 <div class="quarto-category">book</div>
                 <div class="quarto-category">Stata</div>
+                <div class="quarto-category">R</div>
               </div>
                   </div>
   </div>
@@ -245,7 +267,7 @@ ul.task-list li input[type="checkbox"] {
       <div>
       <div class="quarto-title-meta-heading">Published</div>
       <div class="quarto-title-meta-contents">
-        <p class="date">July 9, 2025</p>
+        <p class="date">December 6, 2026</p>
       </div>
     </div>
     
@@ -266,7 +288,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<p>I have developed a set of workshop materials based upon my book on multilevel modeling. The book is entitled <a href="https://academic.oup.com/book/60530"><em>Multilevel Thinking</em></a>. The book discusses multilevel modeling in the context of cross cultural, or international, research.</p>
+<p>I have updated my workshop materials based upon my book on multilevel modeling. The book is entitled <a href="https://academic.oup.com/book/60530"><em>Multilevel Thinking</em></a> <span class="citation" data-cites="Grogan-Kaylor2025">(<a href="#ref-Grogan-Kaylor2025" role="doc-biblioref">Grogan-Kaylor, 2025</a>)</span>. The book discusses multilevel modeling in the context of cross cultural, or international, research. In the book, I discuss multilevel modeling as a quantitatively principled way of exploring human variation and commonality. The workshop materials are a more straightforward exposition of some basic ideas of multilevel modeling.</p>
 <p>The workshop materials are here: <a href="https://agrogan1.github.io/multilevel-workshop/">https://agrogan1.github.io/multilevel-workshop/</a></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -277,7 +299,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-</main> <!-- /main -->
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-Grogan-Kaylor2025" class="csl-entry" role="listitem">
+Grogan-Kaylor, A. (2025). <em>Multilevel thinking: Discovering variation, universals, and particulars in cross-cultural research</em>. Oxford University Press. <a href="https://doi.org/10.1093/9780197806494.001.0001">https://doi.org/10.1093/9780197806494.001.0001</a>
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

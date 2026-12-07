@@ -3,6 +3,7 @@
     "listing": "/blog.html",
     "items": [
       "/posts/multilevel-thinking/index.html",
+      "/posts/multilevel-workshop/index.html",
       "/posts/variables-and-visualization/index.html",
       "/posts/logarithms/index.html",
       "/posts/parenting-and-child-behavioral-problems/index.html",
@@ -68,7 +69,6 @@
       "/posts/updated-Michigan-colors-for-R-graphs/index.html",
       "/posts/interactions-why-care/index.html",
       "/posts/interactions-are-symmetric/index.html",
-      "/posts/multilevel-workshop/index.html",
       "/posts/quick-Stata-MLM-workflow/index.html",
       "/posts/interactions-and-moderation/index.html",
       "/posts/interactions-and-main-effects-mathematical/index.html",
