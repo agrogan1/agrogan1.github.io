@@ -222,6 +222,12 @@ plot_geo(mydata) %>%
     
 * Indigenous Community-level Protective Factors in the Prevention of Suicide: Enlarging a Definition of Cultural Continuity in Rural Alaska Native Communities.
 
+* Health Priorities for Rural Alaska Native Communities at the Extremes of Weather and Climate Change. 
+
+    + [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC13794918/)
+
+
+
 
     
 
