@@ -15,6 +15,8 @@ library(gganimate) # animated beautiful graphs
 
 library(pander) # beautiful tables
 
+# library(sjPlot) # even more beautiful tables
+
 ```
 
 # Introduction
@@ -277,6 +279,8 @@ The last thing that I want to do in this tutorial is to ask the computer to make
 fit <- lm(miles ~ hours, data = runners)
 
 pander(summary(fit))
+
+# tab_model(fit)
 
 ```
 
