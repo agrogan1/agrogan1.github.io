@@ -337,17 +337,17 @@ window.Quarto = {
 <p>Consider a basic regression equation:</p>
 <p><span id="eq-basic-regression-equation"><span class="math display">\[\color{purple}{y_i} \color{black}{=} \color{blue}{\beta_0 + \beta_1 x_{1i}} \color{black}{+} \color{red}{e_i} \tag{2}\]</span></span></p>
 <p>Broadly speaking, as we add independent variables (e.g.&nbsp;<span class="math inline">\(x_2, x_3, \text{etc}...\)</span>) to the <span class="light-content" data-fg="#0000FF" style="color: #0000FF;"><strong>model</strong></span> we reduce the amount of variation in <span class="math inline">\(y_i\)</span> that needs to be explained by the <span class="light-content" data-fg="#FF0000" style="color: #FF0000;"><strong>error</strong></span>, <span class="math inline">\(e_i\)</span>: as the model gains more power, the error decreases.</p>
-<div class="callout callout-style-default callout-tip callout-titled">
+<div id="tip-multilevel" class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Specific Implications for Multilevel Models
+Tip&nbsp;1: Specific Implications for Multilevel Models
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This idea has specific implications for multilevel models, because multilevel models divide up the <span class="light-content" data-fg="#FF0000" style="color: #FF0000;"><strong>error</strong></span> into pieces. For example <span class="math inline">\(e_{ij}\)</span> may become <span class="math inline">\(e_{ij} + u_{0j}\)</span>. As the <span class="math inline">\(x\)</span>’s in the model start to explain more and more of the variation in the dependent variable <span class="math inline">\(y_{ij}\)</span>, the random intercept <span class="math inline">\(u_{0j}\)</span>, possibly along with other random effects, often becomes less and less significant, and may ultimately become an <em>insignificant</em> part of the model. Put more intuitively: sometimes one starts with an unconditional multilevel model in which the random effects are a statistically significant part; as more and more <span class="math inline">\(x\)</span>’s are added to the model, the random effects (e.g.&nbsp;<span class="math inline">\(u_{0j}\)</span>) become less and less important and may even become statistically insignificant! As we improve the multilevel model, the multilevel aspect of the model may become unnecessary!</p>
+<p>This idea has specific implications for multilevel models, because multilevel models divide up the <span class="light-content" data-fg="#FF0000" style="color: #FF0000;"><strong>error</strong></span> into pieces. For example <span class="math inline">\(e_{ij}\)</span> may become <span class="math inline">\(e_{ij} + u_{0j}\)</span>. As the <span class="math inline">\(x\)</span>’s in the model start to explain more and more of the variation in the dependent variable <span class="math inline">\(y_{ij}\)</span>, the random intercept <span class="math inline">\(u_{0j}\)</span>, possibly along with other random effects, often becomes less and less statistically significant, and may ultimately become an <em>insignificant</em> part of the model. Put more intuitively: sometimes one starts with an unconditional multilevel model in which the random effects are a statistically significant part of the model; as more and more <span class="math inline">\(x\)</span>’s are added to the model, the random effects (e.g.&nbsp;<span class="math inline">\(u_{0j}\)</span>) become less and less important, and may even become statistically insignificant! As we improve the multilevel model, the multilevel aspect of the model may become unnecessary!</p>
 </div>
 </div>
 </section>
@@ -358,6 +358,7 @@ window.Quarto = {
 <section id="a-map-of-the-world" class="level1">
 <h1>A Map of the World</h1>
 <p>I also connect Box’s idea, and the idea of <span class="math inline">\(\text{\color{purple}{Data}} = \text{\color{blue}{Model}} + \text{\color{red}{Error}}\)</span> to Borges’ <span class="citation" data-cites="Borges">(<a href="#ref-Borges" role="doc-biblioref">1946; 2004</a>)</span> story of the map-maker. Briefly, the map-maker tried to make as accurate a map of the world as they could. But this perfectly accurate map turned out to be as large as the world itself, and therefore of little use. To be useful, a map has to be an abstraction, it has to be smaller than the world that it tries to describe.</p>
+<p><a href="#tip-multilevel" class="quarto-xref">Tip&nbsp;1</a></p>
 
 
 
