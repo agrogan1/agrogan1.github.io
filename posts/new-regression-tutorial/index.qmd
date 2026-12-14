@@ -15,7 +15,7 @@ library(gganimate) # animated beautiful graphs
 
 library(pander) # beautiful tables
 
-# library(sjPlot) # even more beautiful tables
+library(sjPlot) # even more beautiful tables
 
 ```
 
@@ -26,7 +26,7 @@ Somewhere along the way in a math class in elementary, middle or high school, yo
 ::: {.callout-tip}
 ## Key Idea
 
-We are going to try to illustrate the idea of *regression analysis* using some hypothetical data on *runners*.
+I am going to try to illustrate the idea of *regression analysis* using some hypothetical data on *runners*.
 :::
 
 # Imagine A Single Runner
@@ -275,12 +275,13 @@ The last thing that I want to do in this tutorial is to ask the computer to make
 
 ```{r}
 #| message: false
+#| html-table-processing: none
 
 fit <- lm(miles ~ hours, data = runners)
 
-pander(summary(fit))
+# pander(summary(fit))
 
-# tab_model(fit)
+tab_model(fit)
 
 ```
 
