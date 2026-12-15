@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/posts/multilevel-slides/index.html",
       "/posts/multilevel-thinking/index.html",
       "/posts/multilevel-workshop/index.html",
       "/posts/variables-and-visualization/index.html",
@@ -143,7 +144,7 @@
     "items": []
   },
   {
-    "listing": "/teaching.html",
+    "listing": "/posts/Bayesian-resources/index.html",
     "items": []
   },
   {
@@ -151,7 +152,7 @@
     "items": []
   },
   {
-    "listing": "/posts/Bayesian-resources/index.html",
+    "listing": "/teaching.html",
     "items": []
   },
   {
