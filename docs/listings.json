@@ -2,8 +2,8 @@
   {
     "listing": "/blog.html",
     "items": [
-      "/posts/multilevel-slides/index.html",
       "/posts/multilevel-thinking/index.html",
+      "/posts/multilevel-slides/index.html",
       "/posts/multilevel-workshop/index.html",
       "/posts/variables-and-visualization/index.html",
       "/posts/logarithms/index.html",

@@ -7,13 +7,15 @@ categories: [stats, multilevel, book, Stata, R]
 image: "caregiving.png"
 ---
 
-I created some simplified multilevel workshop slides based upon my [workshop materials](../multilevel-workshop/) on multilevel modeling. 
+I created some slides on multilevel modeling. 
 
-The slides and the workshop materials are based upon my book entitled [*Multilevel Thinking*](https://academic.oup.com/book/60530) [@Grogan-Kaylor2025]. 
+The slides are here: [https://agrogan1.github.io/multilevel-slides/](https://agrogan1.github.io/multilevel-slides/). These slides are a simplified version of my [workshop materials](../multilevel-workshop/) on multilevel modeling. 
 
-The book discusses multilevel modeling in the context of cross cultural, or international, research. In the book, I discuss multilevel modeling as a quantitatively principled way of exploring human variation and commonality. The slides are a simplified exploration of some basic ideas of multilevel modeling. 
+The slides and the workshop materials are based upon my book [*Multilevel Thinking*](https://academic.oup.com/book/60530) [@Grogan-Kaylor2025]. 
 
-The slides are here: [https://agrogan1.github.io/multilevel-slides/](https://agrogan1.github.io/multilevel-slides/)
+The book discusses multilevel modeling in the context of cross cultural, or international, research. In the book, I talk about multilevel modeling as a quantitatively principled way of exploring human variation and commonality. The slides are a simplified exploration of some basic ideas of multilevel modeling. 
+
+
 
 
 
