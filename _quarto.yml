@@ -48,6 +48,8 @@ website:
             href: https://agrogan1.github.io/posts/be-less-wrong/index.html
           - text: "Multiple Principled Solutions"
             href: https://agrogan1.github.io/posts/multiple-principled-solutions/index.html
+          - text: "Terrible First Drafts"
+            href: https://agrogan1.github.io/posts/terrible-first-drafts/index.html
       - about.qmd
 
 bibliography: agrogan.bib
