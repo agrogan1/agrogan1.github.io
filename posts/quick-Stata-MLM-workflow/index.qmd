@@ -52,9 +52,9 @@ And in more recent versions of Stata
 # Multilevel model
 
 1. `mixed y || groupid: // unconditional model`
-2. `estat icc`
-3. `mixed y x1 x2 || groupid:`
-4. `mixed y x1 x2 || groupid: x1 x2`
+2. `estat icc // intra-class correlation coefficient`
+3. `mixed y x1 x2 || groupid: // model with random intercept only`
+4. `mixed y x1 x2 || groupid: x1 x2 // model with random slopes`
 
 # Graph	
 
