@@ -299,6 +299,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#get-data" id="toc-get-data" class="nav-link" data-scroll-target="#get-data">Get Data</a></li>
   <li><a href="#run-sem-model" id="toc-run-sem-model" class="nav-link" data-scroll-target="#run-sem-model">Run <code>sem</code> Model</a></li>
   <li><a href="#make-table-with-etable" id="toc-make-table-with-etable" class="nav-link" data-scroll-target="#make-table-with-etable">Make Table With <code>etable</code></a></li>
+  <li><a href="#a-more-sophisticated-table" id="toc-a-more-sophisticated-table" class="nav-link" data-scroll-target="#a-more-sophisticated-table">A More Sophisticated Table</a></li>
   </ul>
 </nav>
     </div>
@@ -340,7 +341,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>showstars showstarsnote <span class="co">/// show significance stars &amp; note</span></span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>showeq <span class="co">// show equations</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>                                        1    
+<pre><code>Running /Users/agrogan/Desktop/GitHub/agrogan1.github.io/posts/tables-SEM/profile.d
+
+&gt; o ...
+
+
+
+---------------------------------------------
+                                        1    
 ---------------------------------------------
 beneficial outcome                           
   physical punishment in past week  -0.942 **
@@ -363,6 +371,36 @@ physical punishment in past week
                                    (0.048)   
 Number of observations                3000   
 ---------------------------------------------
+** p&lt;.01, * p&lt;.05</code></pre>
+</div>
+</div>
+</section>
+<section id="a-more-sophisticated-table" class="level1">
+<h1>A More Sophisticated Table</h1>
+<p>A colleague on StataList <a href="https://www.statalist.org/forums/forum/general-stata-discussion/general/1788493-trouble-producing-a-table-of-%60sem%60-results-with-%60etable%60-and-%60collect%60">has provided a more sophisticated solution</a> using the new <code>collect</code> command, when we want more information in the table.</p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>Running /Users/agrogan/Desktop/GitHub/agrogan1.github.io/posts/tables-SEM/profile.d
+
+&gt; o ...
+
+
+
+Collection: ETable
+      Rows: coleq[outcome physical_punishment]#colname
+   Columns: result[_r_b _r_ci _r_se _r_z _r_p]#stars
+   Table 1: 8 x 6
+
+-----------------------------------------------------------------------------------
+beneficial outcome                                                                 
+  physical punishment in past week -0.942 ** [-1.105    -0.779] (0.083) -11.33 0.00
+  parental warmth in past week      0.836 **  [0.718     0.954] (0.060)  13.94 0.00
+  recieved intervention             0.671 **  [0.226     1.115] (0.227)   2.96 0.00
+  Intercept                        51.500 ** [50.837    52.162] (0.338) 152.32 0.00
+physical punishment in past week                                                   
+  recieved intervention            -0.051    [-0.149     0.046] (0.050)  -1.03 0.30
+  Intercept                         2.504 **  [2.436     2.571] (0.035)  72.38 0.00
+-----------------------------------------------------------------------------------
 ** p&lt;.01, * p&lt;.05</code></pre>
 </div>
 </div>

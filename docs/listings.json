@@ -3,6 +3,7 @@
     "listing": "/blog.html",
     "items": [
       "/posts/multilevel-thinking/index.html",
+      "/posts/tables-SEM/index.html",
       "/posts/multilevel-slides/index.html",
       "/posts/multilevel-workshop/index.html",
       "/posts/variables-and-visualization/index.html",
@@ -77,7 +78,6 @@
       "/posts/interactions-unpacking/index.html",
       "/posts/ArcGIS-storymaps/index.html",
       "/posts/Simpsons-paradox-R/index.html",
-      "/posts/tables-SEM/index.html",
       "/posts/what-is-data/index.html",
       "/posts/Simpsons-paradox-and-aggregation-paradox/index.html",
       "/posts/tables-in-Stata/index.html",

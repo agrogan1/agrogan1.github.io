@@ -1,6 +1,6 @@
 ---
 title: "Tables for `sem` in Stata"
-date: "2025-6-1"
+date: "2026-12-16"
 author: "Andy Grogan-Kaylor"
 categories: [stats, workflow, Stata]
 image: "numbers.png"
@@ -61,5 +61,15 @@ showeq // show equations
 
 ```
 
+# A More Sophisticated Table
+
+A colleague on StataList [has provided a more sophisticated solution](https://www.statalist.org/forums/forum/general-stata-discussion/general/1788493-trouble-producing-a-table-of-%60sem%60-results-with-%60etable%60-and-%60collect%60) using the new `collect` command, when we want more information in the table.
+
+```{stata}
+
+collect layout (coleq[outcome physical_punishment]#colname) ///
+    (result[_r_b _r_ci _r_se _r_z _r_p]#stars)
+
+```
 
 
